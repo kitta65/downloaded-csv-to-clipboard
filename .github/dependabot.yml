@@ -1,12 +1,13 @@
 version: 2
 updates:
-# - package-ecosystem: "npm"
-#   directory: "/"
-#   schedule:
-#     interval: "monthly"
-#   open-pull-requests-limit: 50
-# - package-ecosystem: "github-actions"
-#   directory: "/"
-#   schedule:
-#     interval: "monthly"
-#   open-pull-requests-limit: 50
+  # Set open-pull-requests-limit back to a positive number (previously 50) to resume version updates.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 0
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 0
